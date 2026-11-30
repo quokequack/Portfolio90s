@@ -11,12 +11,7 @@
           <div role="img" aria-label="Televisão ligando com chuvisco e mostrando a foto de Maria Luísa" style="position: absolute; left: 17.4%; top: 33%; width: 50.2%; height: 42.6%; border-radius: 14% / 18%; overflow: hidden; background: #0E0A12">
 
             <!-- foto -->
-            <div class="tv-photo" style="position: absolute; inset: 0; background: #FFB8D6; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; padding: 12px">
-              <div style="position: absolute; inset: 8%; border: 2px dashed #120A0E; border-radius: 12px; opacity: 0.4"></div>
-              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#120A0E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
-              <p class="vt" style="margin: 0; font-size: clamp(18px, 2.4vw, 26px)">[SUA FOTO AQUI]</p>
-              <p class="vt" style="margin: 0; font-size: clamp(14px, 1.6vw, 18px); color: #4A2A38">imagem horizontal · 6:5</p>
-            </div>
+            <img src="./assets/images/malu.jpeg" alt="" class="tv-photo" width="640" height="640" style="position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
 
             <!-- chuvisco -->
             <div class="tv-noise" aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden; background: #6E6670">
