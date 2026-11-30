@@ -1,7 +1,5 @@
 # Portfólio TV90
 
-Abra `portfolio-tv90.html` no navegador. Não é necessário instalar dependências ou executar um build. Para publicar, envie o HTML junto com a pasta `assets`, mantendo a estrutura.
-
 ## Organização
 
 ```text
